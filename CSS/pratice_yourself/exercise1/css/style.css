@@ -1,0 +1,27 @@
+body {
+    background-image: url("https://img.freepik.com/free-vector/realistic-coffee-background-with-drawings_157027-1112.jpg");
+    background-size: cover;
+    
+}
+.main-content{
+    background-color: aliceblue;
+    margin: 10px auto ;
+    width: 50%;
+    border-radius: 10px;
+}
+.header {
+    margin-top: 10%;
+    padding-top: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+    text-align: center;
+}
+.hr {
+    color: red;
+}
+.main-menu {
+    padding-left: 100px;
+}
+.item {
+    
+}
