@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Programming</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="main">Web Programming</h1>
+    <hr/>
+    <h2>Content</h2>
+    <ol type="I">
+        <li>HTML</li>
+        <ol>
+            <li><a href="#elements">Html Elements</a></li>
+            <li><a href="#image">Insert Image</a></li>
+            <li><a href="#link">Hyperlink</a></li>
+            <li><a href="#table">Table</a></li>
+            <li><a href="#form">Form</a></li>
+        </ol>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+    <hr/>
+    <h2><a name="elements">Html Elements</a></h2>
+    <p>An HTML element is the fundamental building block of a web page. It defines the structure and content of a document by telling the web browser how to display specific parts, such as headings, paragraphs, or links.For example:</p>
+    <pre>
+        &lt;h1&gt;This is a heading&lt;/h1&gt;
+        &lt;p&gt;This is a paragraph.&lt;/p&gt;
+    </pre>
+    <hr/>
+    <h2><a name="image">Insert Image</a></h2>
+    <p>To insert an image in HTML, you can use the &lt;img&gt; tag. The &lt;img&gt; tag is a self-closing tag that requires the 'src' attribute to specify the path to the image file and the 'alt' attribute to provide alternative text for accessibility. For example:</p>
+    <pre>
+        &lt;img src="path/to/image.jpg" alt="Description of the image"&gt;
+    </pre>
+    <hr/>
+    <h2><a name="link">Hyperlink</a></h2>
+    <p>To create a hyperlink in HTML, you can use the &lt;a&gt; tag. The &lt;a&gt; tag requires the 'href' attribute to specify the URL of the page you want to link to. For example:</p>
+    <pre>
+        &lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;
+    </pre>
+    <hr/>
+    <h2><a name="table">Table</a></h2>
+    <p>To create a table in HTML, you can use the &lt;table&gt; tag along with &lt;tr&gt; for table rows, &lt;th&gt; for table headers, and &lt;td&gt; for table data cells. For example:</p>
+    <pre>
+        &lt;table border="1"&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Header 1&lt;/th&gt;
+                &lt;th&gt;Header 2&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Data 1&lt;/td&gt;
+                &lt;td&gt;Data 2&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;  
+    </pre>
+    <hr/>
+    <h2><a name="form">Form</a></h2>
+    <p>To create a form in HTML, you can use the &lt;form&gt; tag. The &lt;form&gt; tag requires the 'action' attribute to specify where to send the form data when submitted, and the 'method' attribute to specify the HTTP method to use. For example:</p>
+    <pre>
+        &lt;form action="submit.php" method="post"&gt;
+            &lt;label for="name"&gt;Name:&lt;/label&gt;
+            &lt;input type="text" id="name" name="name"&gt;
+            &lt;input type="submit" value="Submit"&gt;
+        &lt;/form&gt;
+    </pre>
+    <br>
+    <h3 style="text-align: center;">@2026@</h3>
+</body>
+</html>

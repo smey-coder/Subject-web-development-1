@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coffee Shop</title>
     <style>
+        body {
+            font-family: 'Limon NU S1';
+        }
         td img {
             width: 100%;
+            border-radius: 10px;
         }
         td {
             width: 23%;
         }
         .free-ds{
             color: rgb(129, 72, 4);
-            text-decoration: none;
-        }
-        .foodter{
-            width: 100%;
-            height: 20%;
+            text-decoration: underline;
         }
         /* .header {
             background-color: rgb(121, 130, 159);
@@ -30,7 +30,7 @@
             margin: 0;
             padding: 0;
             overflow: hidden;
-            background-color: rgb(104, 155, 169);
+            background-color: rgb(227, 221, 110);
             border-radius: 10px;
         }
         li {
@@ -46,6 +46,16 @@
             background-color: white;
             color: black;
         }
+        /* .img-row td {
+            height: 300px;
+        }
+
+        .img-row img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        } */
     </style>
 </head>
 <body>
@@ -60,6 +70,7 @@
                     <li><a href="#about">About</a></li>
                     <li><a href="#service">Services</a></li>
                     <li><a href="#promotion">Promotion</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </td>
         </tr>
@@ -67,12 +78,10 @@
             <!-- colspan for merge  -->
             <td colspan="2"><img src="images/banner1.jpg"></td>
             <td colspan="2">
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat quis mollitia 
-                   cumque nisi veniam eveniet tempora nam minima suscipit nobis harum, ab laboriosam 
-                   a itaque, deserunt illo facilis neque fugit.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat quis mollitia cumque nisi veniam eveniet tempora nam minima suscipit nobis harum, ab laboriosam a itaque, deserunt illo facilis neque fugit.</p>
             </td>
         </tr>
-        <tr>
+        <tr class="img-row">
             <td><img src="images/img (1).jpg"></td>
             <td><img src="images/img (2).jpg"></td>
             <td><img src="images/img (3).jpg"></td>
@@ -81,7 +90,7 @@
         <tr>
             <td colspan="2">
                 <h3 class="free-ds">Free Delivery Service</h3>
-                <hr>
+                <hr/>
                 <p>ទទួលបានបទពិសោធន៍ពីភាពងាយស្រួលក្នុងការកុម្ម៉ង់ជាមួយសេវាដឹកជញ្ជូនរបស់ប្រោនបានដោយឥតគិតថ្លៃលើការកុម្ម៉ង់ចាប់ពី 10 ដុល្លារឡើងសម្រាប់ភេសជ្ជៈ នំ នំខេក និងម្ហូប។ សមាជិកកម្មវិធី BROWN Reward អាចធ្វើការកុម្ម៉ង់តាមរយៈកម្មវិធី BROWN App និងអាចសន្សំពិន្ទុបានទៀតផង។</p>
             </td>
             <td>សម្រាប់ព័ត៌មានបន្ថែម សូមទំនាក់ទំនងផ្នែកសេវាអតិថិជន តាមរយៈលេខទូរស័ព្ទ 093-222-567 និង 092-222-865។oandonbsp;</td>
@@ -116,35 +125,28 @@
             </td>
 
             <td>
-                <br></br>
+                <br><br>
                 <img src="images/qr_app_download.png" alt="No Image"><br>
                 <img src="images/home_browncard_appstore.png" alt="No Image">
             </td>
         </tr>
-        <!-- <tr>
+        <tr>
             <td colspan="2">
+                <p>Google Maps</p>
                 <iframe 
-                    src="https://www.google.com/maps/embed?pb=..."
-                    width="100%" 
-                    height="300" 
-                    style="border:2;">
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4127.328521717213!2d104.92754021080145!3d11.588116043650043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310953fd9f9a51e9%3A0xc26eafcd2ed5ca29!2sNorton%20University!5e1!3m2!1sen!2skh!4v1775528242568!5m2!1sen!2skh"
+                    style="width:100%; height:300px; border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
                 </iframe>
             </td>
-            <td colspan="2">
-                To upload (embed) Google Map into your website (HTML), you don’t actually upload it like an image—you embed it using an iframe from Google Maps.
+            <td colspan="2" style="padding: 50px; text-align: left;">
+                <h2 style="text-align: center; color: blue;"><a name="contact">Contact Us</a></h2>
+                <p>Address: No. 63, Street 271, Sangkat Chaktomuk, Khan Daun Penh, Phnom Penh, Cambodia.</p>
+                <p>Phone: +855 23 999 888</p>
+                <p>Email: <a href="https://www.browncoffee.com.kh/">info@browncoffee.com.kh</a></p>
             </td>
-        </tr> -->
-        <!-- <tr class="foodter" style="border-radius: 50px;">
-            <td colspan="4" style="background-color: rgb(143, 198, 212); padding: 20px;">
-                <h4 style="text-decoration: underline; font-size: 17px; color: aliceblue;">Detail of food</h3>
-                <dl>
-                    <dt>ទឹកត្នោត</dt>
-                    <dd>ការ​ទទួលទាន​ទឹកត្នោត​ក្នុង​បរិមាណ​សមរម្យ អាច​ជួយ​កាត់បន្ថយ​បញ្ហា​ទាក់ទង​នឹង​ជំងឺ​បេះដូង​ដូចជា​គាំងបេះដូង ខ្សោយបេះដូង និង​ជំងឺ​សរសៃឈាម​បេះដូង។ </dd>
-                    <dt>Coffee</dt>
-                    <dd>Coffee is a beverage brewed from roasted, ground coffee beans.</dd>
-                </dl>
-            </td>
-        </tr> -->
+        </tr>
     </table>
 </body>
 </html>
