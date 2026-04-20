@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <style>
+        .register{
+            font-size: 16px;
+            color: white;
+            background-color: greenyellow;
+            border-radius: 5px;
+            border: 0;
+        }
+        .register:hover{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registeration Form</h1>
+    Please fill in the form table:
+    <form>
+        <table border="0" cellpadding="5">
+            <tr>
+                <td>Name</td>
+                <td>
+                    <input type="text" name="name" placeholder="Enter your name"/>
+                </td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender" value="male"/> Male
+                    <input type="radio" name="gender" value="female"/> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Operation System</td>
+                <td>
+                    <select>
+                        <option>Window</option>
+                        <option>Linux</option>
+                        <option>Mac OS</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Device</td>
+                <td>
+                    <input type="checkbox">Digital Camera
+                    <input type="checkbox">MP3 Player
+                    <input type="checkbox">Wireless LAN
+                </td>
+            </tr>
+            <tr>
+                <td>Portrait</td>
+                <td>
+                    <input type="file" name="portrait"/>
+                </td>
+            </tr>
+            <tr>
+                <td>Mini Biography</td>
+                <td>
+                    <textarea rows="5" cols="40"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input class="register" type="submit" value="Register"/>
+                    <input class="reset" type="reset" value="Clear"/>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
